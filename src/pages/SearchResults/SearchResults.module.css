@@ -1,0 +1,186 @@
+.searchResults {
+  padding: 24px 0;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.filterInputs {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.filterInputs input,
+.filterInputs select {
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  flex: 1;
+  min-width: 120px;
+}
+
+.filterInputs input:focus,
+.filterInputs select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.searchBtn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.searchBtn:hover {
+  background-color: #1a3a8a;
+}
+
+.optionsBtn {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.optionsBtn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 32px;
+}
+
+.tripList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tripOption {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: border-color 0.2s;
+}
+
+.tripOption:hover {
+  border-color: var(--primary);
+}
+
+.tripInfo {
+  flex: 1;
+}
+
+.operator {
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.route {
+  color: var(--text);
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.schedule {
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.features {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--text);
+  margin-right: 24px;
+}
+
+.selectBtn {
+  background-color: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.selectBtn:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.selectBtn.selected {
+  background-color: var(--primary);
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filterInputs {
+    flex-direction: column;
+  }
+
+  .tripOption {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .price {
+    margin-right: 0;
+  }
+}

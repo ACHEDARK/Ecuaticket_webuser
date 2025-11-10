@@ -1,0 +1,163 @@
+.pairDevice {
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  color: var(--text);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.instructions {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.instructions h2 {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.instructions ol {
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.instructions li {
+  margin-bottom: 8px;
+}
+
+.qrSection {
+  display: flex;
+  justify-content: center;
+}
+
+.qrPlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px;
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  color: var(--muted);
+}
+
+.qrPlaceholder svg {
+  opacity: 0.6;
+}
+
+.qrPlaceholder p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.devicesSection {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.devicesSection h2 {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.devicesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.backBtn,
+.pairBtn {
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 140px;
+}
+
+.backBtn {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.backBtn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.pairBtn {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+}
+
+.pairBtn:hover:not(:disabled) {
+  background-color: #1a3a8a;
+}
+
+.pairBtn:disabled {
+  background-color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .pairDevice {
+    padding: 16px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .devicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .backBtn,
+  .pairBtn {
+    width: 100%;
+  }
+}

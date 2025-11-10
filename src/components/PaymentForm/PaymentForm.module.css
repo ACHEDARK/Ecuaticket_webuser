@@ -1,0 +1,143 @@
+.paymentForm {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.paymentMethods h3,
+.cardForm h3 {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.method {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.method:hover {
+  border-color: var(--primary);
+  background-color: rgba(59, 130, 246, 0.05);
+}
+
+.method input[type="radio"] {
+  display: none;
+}
+
+.method input[type="radio"]:checked + .methodLabel {
+  color: var(--primary);
+}
+
+.methodLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.methodLabel svg {
+  color: var(--muted);
+  transition: color 0.2s;
+}
+
+.method input[type="radio"]:checked + .methodLabel svg {
+  color: var(--primary);
+}
+
+.cardForm {
+  margin-top: 24px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input {
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.input::placeholder {
+  color: var(--muted);
+}
+
+.paypalInfo {
+  margin-top: 24px;
+}
+
+.paypalNotice {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background-color: rgba(59, 130, 246, 0.05);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 8px;
+}
+
+.paypalNotice svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.paypalNotice p {
+  color: var(--text);
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .paymentForm {
+    padding: 16px;
+  }
+
+  .paypalNotice {
+    flex-direction: column;
+    text-align: center;
+  }
+}

@@ -1,0 +1,93 @@
+.panel {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+}
+
+.title {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.tripSummary {
+  background-color: var(--bg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.origin,
+.destination {
+  color: var(--text);
+}
+
+.arrow {
+  color: var(--muted);
+}
+
+.details {
+  margin-bottom: 12px;
+}
+
+.operator {
+  color: var(--text);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.schedule {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--text);
+  text-align: right;
+}
+
+.continueBtn {
+  width: 100%;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.continueBtn:hover {
+  background-color: #1a3a8a;
+}
+
+@media (max-width: 1024px) {
+  .panel {
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .tripSummary {
+    padding: 12px;
+  }
+}

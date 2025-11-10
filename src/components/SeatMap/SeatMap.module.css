@@ -1,0 +1,130 @@
+.seatMap {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.busContainer {
+  background-color: var(--panel);
+  border-radius: 16px;
+  padding: 32px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+
+.driverArea {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.driver {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.driver svg {
+  opacity: 0.6;
+}
+
+.seatsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rowLabel {
+  width: 24px;
+  text-align: center;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.seat {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.seat.available {
+  background-color: #10b981;
+  color: white;
+}
+
+.seat.available:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+.seat.selected {
+  background-color: var(--primary);
+  color: white;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+}
+
+.seat.occupied {
+  background-color: #ef4444;
+  color: white;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.seat:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Aisle spacing */
+.row:nth-child(2) .seat:nth-child(3),
+.row:nth-child(3) .seat:nth-child(3),
+.row:nth-child(4) .seat:nth-child(3) {
+  margin-right: 24px;
+}
+
+@media (max-width: 768px) {
+  .busContainer {
+    padding: 16px;
+  }
+
+  .seatsGrid {
+    gap: 12px;
+  }
+
+  .row {
+    gap: 12px;
+  }
+
+  .seat {
+    width: 40px;
+    height: 40px;
+    font-size: 11px;
+  }
+
+  .row:nth-child(2) .seat:nth-child(3),
+  .row:nth-child(3) .seat:nth-child(3),
+  .row:nth-child(4) .seat:nth-child(3) {
+    margin-right: 16px;
+  }
+}

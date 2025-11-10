@@ -1,0 +1,151 @@
+.seatSelection {
+  padding: 24px 0;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.seatSection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.legend {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.seatIcon {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.seatIcon.available {
+  background-color: #10b981;
+}
+
+.seatIcon.selected {
+  background-color: var(--primary);
+}
+
+.seatIcon.occupied {
+  background-color: #ef4444;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.selectedSeats {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.selectedSeats h3 {
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.seatsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.selectedSeat {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: var(--primary);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.backBtn,
+.continueBtn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.backBtn {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.backBtn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.continueBtn {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+}
+
+.continueBtn:hover {
+  background-color: #1a3a8a;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .legend {
+    gap: 16px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

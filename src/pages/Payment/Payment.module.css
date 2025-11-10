@@ -1,0 +1,79 @@
+.payment {
+  padding: 24px 0;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formSection h2 {
+  color: var(--text);
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.backBtn,
+.continueBtn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.backBtn {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.backBtn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.continueBtn {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+}
+
+.continueBtn:hover {
+  background-color: #1a3a8a;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

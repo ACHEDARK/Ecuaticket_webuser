@@ -1,0 +1,228 @@
+.card {
+  background-color: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.origin,
+.destination {
+  color: var(--text);
+}
+
+.arrow {
+  color: var(--muted);
+}
+
+.time {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.details {
+  margin-bottom: 24px;
+}
+
+.operator {
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.features {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.detailsBtn {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.detailsBtn:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.buyBtn {
+  background-color: var(--primary);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.buyBtn:hover {
+  background-color: #1a3a8a;
+}
+
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 16px;
+  }
+
+  .header {
+    margin-bottom: 12px;
+  }
+
+  .route {
+    font-size: 16px;
+  }
+
+  .time {
+    font-size: 12px;
+  }
+
+  .details {
+    margin-bottom: 16px;
+  }
+
+  .features {
+    gap: 6px;
+  }
+
+  .feature {
+    padding: 3px 6px;
+    font-size: 11px;
+  }
+
+  .price {
+    font-size: 20px;
+  }
+
+  .actions {
+    gap: 8px;
+  }
+
+  .detailsBtn,
+  .buyBtn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 12px;
+  }
+
+  .header {
+    margin-bottom: 8px;
+  }
+
+  .route {
+    font-size: 14px;
+    gap: 4px;
+  }
+
+  .time {
+    font-size: 11px;
+  }
+
+  .details {
+    margin-bottom: 12px;
+  }
+
+  .operator {
+    margin-bottom: 6px;
+  }
+
+  .features {
+    gap: 4px;
+  }
+
+  .feature {
+    padding: 2px 4px;
+    font-size: 10px;
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  .actions {
+    gap: 6px;
+  }
+
+  .detailsBtn,
+  .buyBtn {
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+}

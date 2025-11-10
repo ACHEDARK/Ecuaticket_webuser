@@ -1,0 +1,87 @@
+.deviceCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background-color: var(--panel);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.deviceCard:hover {
+  border-color: var(--primary);
+  background-color: rgba(59, 130, 246, 0.05);
+}
+
+.deviceCard.selected {
+  border-color: var(--primary);
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.deviceIcon {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.deviceCard.selected .deviceIcon {
+  color: var(--primary);
+}
+
+.deviceInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.deviceName {
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.deviceType {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.deviceStatus {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.deviceCard.selected .deviceStatus {
+  color: var(--primary);
+}
+
+.selectionIndicator {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  .deviceCard {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .deviceIcon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .deviceName {
+    font-size: 14px;
+  }
+
+  .deviceType {
+    font-size: 13px;
+  }
+
+  .deviceStatus {
+    font-size: 11px;
+  }
+}
